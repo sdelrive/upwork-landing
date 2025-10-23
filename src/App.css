@@ -1,0 +1,122 @@
+*{
+  background-color: white;
+     font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+}
+
+
+
+
+.home{
+  background-color: white;
+  width: 100vw;
+}
+
+
+
+
+
+
+.home-header{
+  background-color: white;
+  height: 25vh;
+  display: flex;
+}
+
+.home-wakapi-logo{
+
+  width: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home-pages{
+
+  width: 60%;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.home-pages-select{
+  color: black;
+  width: 16.666%;
+  text-align: center;
+  margin: auto;
+
+  font-weight: 450;              /* negrita media */
+  font-size:1.2rem;
+  line-height: 1.2;
+  letter-spacing: 0.005em;       /* leve tracking */
+  color: #111;
+  text-decoration: none;
+  transition: opacity 160ms ease, text-underline-offset 160ms ease;
+
+}
+.home-select-language{
+  width: 10%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+.home-lets-talk{
+    width: 10%;
+    display: flex;
+    align-items: center;
+}
+
+
+.home-lets-talk button{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #00C26B;                /* verde principal */
+  background-color: transparent;
+  border: 2px solid #00C26B;     /* borde verde */
+  border-radius: 9999px;         /* forma de píldora */
+  padding: 10px 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  width: 200px;
+
+}
+
+.home-lets-talk button:hover{
+
+  background-color: #00C26B;
+  color: #fff;
+
+  
+}
+
+
+.home-lets-talk button:active {
+  transform: scale(0.97);
+}
+
+
+
+
+
+
+
+
+
+/* MAIN */
+
+.home-main-content{
+  height: 75vh;
+  width: 100vw;
+}
